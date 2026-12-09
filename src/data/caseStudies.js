@@ -1,6 +1,5 @@
 // Case-study pages, keyed by project slug. Each one follows the same structure:
 // intro → features → how it works → a hard problem → testing → what I'd improve.
-// Keep the wording in your own voice: these double as your interview answers.
 
 export const caseStudies = {
   openaisle: {

@@ -2,7 +2,7 @@
 
 Personal portfolio: featured projects with case studies, more projects, skills, about and contact.
 
-**Live:** _add your Vercel URL here_
+**Live:** https://suprakash-portfolio.vercel.app
 
 ## Tech stack
 

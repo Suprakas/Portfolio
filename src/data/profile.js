@@ -1,7 +1,3 @@
-// Everything about you lives here. Change text in this file, not in the components.
-
-// 'internal' = the version for the internal role move (no work-experience section).
-// 'external' = shows the experience section and the external CV. Switch later with one edit.
 export const MODE = 'internal';
 
 export const profile = {
@@ -15,8 +11,8 @@ export const profile = {
   // Replace public/cv/Suprakash-Ballav-CV.pdf with your latest CV (keep the same file name)
   cvUrl: '/cv/Suprakash-Ballav-CV.pdf',
   photo: '/images/suprakash.webp',
-  photoAlt: 'Portrait of Suprakash Ballav',
-  portfolioRepo: 'https://github.com/Suprakas/portfolio',
+  photoAlt: 'My Portfolio image',
+  portfolioRepo: 'https://github.com/Suprakas/Portfolio',
 };
 
 // Short paragraphs, shown in the About section
