@@ -52,7 +52,7 @@ const Hero = () => (
       width="600"
       height="800"
       fetchPriority="high"
-      className="aspect-[3/4] w-full max-w-[200px] flex-[1_1_200px] rounded-3xl object-cover shadow-[0_20px_40px_rgba(20,22,26,0.14)] sm:max-w-[300px]"
+      className="border-line-strong aspect-[3/4] w-full max-w-[200px] flex-[1_1_200px] rounded-3xl border object-cover object-[center_20%] shadow-[0_20px_40px_rgba(20,22,26,0.14)] sm:max-w-[300px]"
     />
   </section>
 );
